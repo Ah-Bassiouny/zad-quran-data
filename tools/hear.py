@@ -7,7 +7,8 @@ import align
 from transformers import Wav2Vec2ForCTC, Wav2Vec2Processor
 folder, *refs = sys.argv[1:]
 proc = Wav2Vec2Processor.from_pretrained(align.MODEL)
-model = Wav2Vec2ForCTC.from_pretrained(align.MODEL).eval().to("cuda")
+device = "cuda" if torch.cuda.is_available() else "cpu"
+model = Wav2Vec2ForCTC.from_pretrained(align.MODEL).eval().to(device)
 inv = {v: k for k, v in proc.tokenizer.get_vocab().items()}
 for i in range(0, len(refs), 2):
     s, a = int(refs[i]), int(refs[i + 1])

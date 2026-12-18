@@ -7,22 +7,35 @@ The data in `data/` is licensed under the Creative Commons Attribution-NonCommer
 (from https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 The programs in `tools/` are under the MIT License, in tools/LICENSE. Anyone may use
-them for any purpose, commercial included, as long as they keep that notice. The data
-they produce here stays under CC BY-NC 4.0.
+them for any purpose, commercial included, as long as the copyright and license notice
+is kept. The data they produce here stays under CC BY-NC 4.0.
 
-## What this means for the data
+## How we read the license for the data
 
-- Credit "Zad Almuslim" with a link to this project wherever the data is used or shown.
+This is how we, the licensor, read it. If you are unsure, ask us.
+
+- Credit "Zad Almuslim", link to this project and to the license, and say if you changed
+  the data, wherever it is used or shown. For example:
+  "Mushaf layout and word timings: Zad Almuslim (https://github.com/Ah-Bassiouny/zad-quran-data), CC BY-NC 4.0."
 - Non-commercial use only. We read "NonCommercial" (Section 1(i) of the license) as
   ruling out any app, site or service with ads, a subscription, in-app purchases or any
   other payment, even when it is free to download. For such use, ask us first:
   support@zadalmuslim.app
 
+## What the license covers
+
+Our own work only: extracting the line layout from the fonts and the timings from the
+recordings, and putting them in this form. The line arrangement itself is that of the
+Madinah Mushaf printed by the King Fahd Complex in 1405 AH. The strings in
+`data/mushaf-lines.json` are character codes of the Complex's QCF V1 page fonts; no font
+data is included.
+
 ## Not covered
 
-This license is for our own work only. The following are not included and are not ours:
+The following are not included and are not ours:
 
 - The mushaf page fonts (QCF V1): © King Fahd Glorious Quran Printing Complex.
-- The Uthmani text: Tanzil (https://tanzil.net), under its own terms.
+- The Uthmani text: Tanzil Project (https://tanzil.net), under CC BY 3.0 with the
+  condition that the text is copied verbatim (https://tanzil.net/docs/text_license).
 - The recitations: EveryAyah (https://everyayah.com) and their reciters.
 - The speech model wav2vec2-large-xlsr-53-arabic: Jonatas Grosman, Apache 2.0.

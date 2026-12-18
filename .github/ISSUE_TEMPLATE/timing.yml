@@ -1,11 +1,11 @@
-name: Word timing mistake · غلط في توقيت كلمة
-description: A word lights up too early, too late, or a repeat is wrong.
+name: Word timing mistake · خطأ في توقيت كلمة
+description: A word starts too early or too late, or a repeat is wrong. · كلمة يبدأ توقيتها مبكرًا أو متأخرًا، أو إعادة غير صحيحة.
 labels: [timing]
 body:
   - type: input
     id: reciter
     attributes:
-      label: Reciter folder · القارئ
+      label: Reciter folder · مجلد القارئ
       placeholder: Alafasy_128kbps
     validations:
       required: true
@@ -19,7 +19,7 @@ body:
   - type: textarea
     id: what
     attributes:
-      label: What is wrong · إيه الغلط
-      description: Which word, and what you hear at that moment. · أنهي كلمة، وإيه اللي بتسمعه وقتها.
+      label: What is wrong · موضع الخطأ
+      description: Which word, and what you hear at that moment. · أيّ كلمة، وماذا تسمع في تلك اللحظة.
     validations:
       required: true

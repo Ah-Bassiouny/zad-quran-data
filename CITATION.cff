@@ -1,9 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this data, please cite it as below."
 title: "Zad Almuslim mushaf data: the Madinah Mushaf line layout and word timings for Quran recitations"
+abstract: "The line layout of all 604 pages of the Madinah Mushaf (King Fahd Complex print of 1405 AH), extracted from the Complex's QCF V1 page fonts, and the start time of every word of every ayah for eight reciters in the Hafs riwayah, made by CTC forced alignment with an Arabic wav2vec2 model on EveryAyah recordings, with repeated words recorded in order."
 type: dataset
-version: 1.0.0
-date-released: 2026-12-18
+version: 1.0.1
+date-released: 2026-12-19
 authors:
   - given-names: Ahmed
     family-names: Bassiouny
@@ -19,3 +20,25 @@ keywords:
   - forced alignment
   - Quran recitation
   - Arabic
+references:
+  - type: software
+    title: "wav2vec2-large-xlsr-53-arabic"
+    authors:
+      - given-names: Jonatas
+        family-names: Grosman
+    url: "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-arabic"
+    license: Apache-2.0
+  - type: data
+    title: "Tanzil Quran Text (Uthmani)"
+    authors:
+      - name: "Tanzil Project"
+    url: "https://tanzil.net"
+  - type: data
+    title: "EveryAyah recitations"
+    authors:
+      - name: "EveryAyah"
+    url: "https://everyayah.com"
+  - type: generic
+    title: "QCF V1 Madinah Mushaf page fonts"
+    authors:
+      - name: "King Fahd Glorious Quran Printing Complex"

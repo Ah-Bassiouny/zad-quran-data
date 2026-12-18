@@ -1,0 +1,7 @@
+# For tools/align.py and tools/hear.py (Python 3.12). Install torch and torchaudio
+# from https://pytorch.org for your CUDA version, or the CPU build.
+torch==2.5.1
+torchaudio==2.5.1
+transformers==4.46.3
+soundfile==0.14.0
+numpy==2.5.5

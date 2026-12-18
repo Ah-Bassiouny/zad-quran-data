@@ -1,6 +1,6 @@
-// Builds src/data/mushaf-lines.json: the layout of the 604-page Madinah mushaf, worked
-// out from nothing but the King Fahd Complex page fonts (assets/qcf) and the bundled
-// text (src/data/quran.json). No outside service is asked.
+// Builds data/mushaf-lines.json: the line layout of the 604-page Madinah Mushaf, worked
+// out locally from the King Fahd Complex page fonts (fonts/) and the Tanzil text
+// (text/quran.json, from get-text.js), without any existing layout data.
 //
 // How it works:
 //   - Each page font holds that page's words as consecutive characters from U+FB51 on
@@ -33,10 +33,10 @@
 //       strings of consecutive words of one ayah starting at word number `word`
 //       (the ayah number counts as the word after the last).
 //
-// Usage: node scripts/build-mushaf-lines.js [--fonts <dir>] [--text <file>] [--out <file>] [--check <old-file>]
-//   --fonts  the folder of p1.ttf ... p604.ttf (default assets/qcf)
-//   --text   the text, {"ayahs": [surah][ayah] = [text, ...]} (default src/data/quran.json)
-//   --out    where to write (default src/data/mushaf-lines.json)
+// Usage: node tools/build-mushaf-lines.js [--fonts <dir>] [--text <file>] [--out <file>] [--check <old-file>]
+//   --fonts  the folder of p1.ttf ... p604.ttf (default fonts)
+//   --text   the text, {"ayahs": [surah][ayah] = [text, ...]} (default text/quran.json)
+//   --out    where to write (default data/mushaf-lines.json)
 //   --check  compares the result with another copy of the file line by line and
 //            writes nothing.
 const fs = require("fs");
@@ -47,8 +47,8 @@ const arg = (name, fallback) => {
   const i = process.argv.indexOf(name);
   return i > 0 ? path.resolve(process.argv[i + 1]) : fallback;
 };
-const fontDir = arg("--fonts", path.join(root, "assets", "qcf"));
-const quran = require(arg("--text", path.join(root, "src", "data", "quran.json")));
+const fontDir = arg("--fonts", path.join(root, "fonts"));
+const quran = require(arg("--text", path.join(root, "text", "quran.json")));
 const PAGES = 604;
 const LINES = 15;
 
@@ -66,7 +66,7 @@ const SET_BY_HAND = {
   604: [10, 9, 11, 9, 8, 9, 8, 5, 4],
 };
 
-/** Same word splitting as src/lib/quran.ts: marks stay with their word, ۞ with the next. */
+/** How the text is split into words, here and in the timings: marks stay with their word, ۞ with the next. */
 function splitWords(text) {
   const out = [];
   let prefix = "";
@@ -378,7 +378,7 @@ const pages = build();
 const oldFile = arg("--check");
 if (oldFile) check(pages, oldFile);
 else {
-  const out = arg("--out", path.join(root, "src", "data", "mushaf-lines.json"));
+  const out = arg("--out", path.join(root, "data", "mushaf-lines.json"));
   fs.writeFileSync(out, JSON.stringify(pages));
   console.log("wrote", out, (fs.statSync(out).size / 1024).toFixed(0) + " KB");
 }

@@ -6,7 +6,7 @@ likely each letter is. The ayah's own letters, in order, are then forced onto th
 (CTC forced alignment), and each word's start is the first moment of its first letter.
 
 Output: out/<folder>.json, [surah][ayah] = [start ms of each word], words split
-as the app splits them (pause marks stay with their word, the hizb sign with the next one).
+as the layout splits them (pause marks stay with their word, the hizb sign with the next one).
 An ayah in which the reciter repeats words is instead [[word number, start ms], ...], every
 word each time it is said, in the order it is said.
 Resumable: per-surah results are kept in out/<folder>/SSS.json.

@@ -1,4 +1,4 @@
-name: Page layout mistake · غلط في ترتيب السطور
+name: Page layout mistake · خطأ في ترتيب السطور
 description: A line holds the wrong words, compared with the printed Madinah Mushaf.
 labels: [layout]
 body:
@@ -12,7 +12,7 @@ body:
   - type: textarea
     id: what
     attributes:
-      label: What the printed mushaf has · المكتوب في المصحف المطبوع
-      description: The words the line should start and end with, and which print you compared with. · السطر المفروض يبدأ وينتهي بأنهي كلمة، وقارنت بأنهي طبعة.
+      label: What the printed mushaf has · ما في المصحف المطبوع
+      description: The words the line should start and end with, and which print you compared with. · الكلمة التي ينبغي أن يبدأ بها السطر، والكلمة التي ينتهي بها، والطبعة التي قارنت بها.
     validations:
       required: true

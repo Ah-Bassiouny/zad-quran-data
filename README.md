@@ -2,86 +2,101 @@
 
 [![Data: CC BY-NC 4.0](https://img.shields.io/badge/data-CC%20BY--NC%204.0-1f7a4d)](LICENSE) [![Tools: MIT](https://img.shields.io/badge/tools-MIT-c9a227)](tools/LICENSE) [![jsDelivr](https://data.jsdelivr.com/v1/package/gh/Ah-Bassiouny/zad-quran-data/badge)](https://www.jsdelivr.com/package/gh/Ah-Bassiouny/zad-quran-data) ![604 pages](https://img.shields.io/badge/mushaf-604%20pages-1f7a4d) ![8 reciters](https://img.shields.io/badge/word%20timings-8%20reciters-1f7a4d)
 
-The line layout of every page of the Madinah Mushaf, and word-by-word timings for eight Quran reciters, made from scratch and free for non-commercial work. · ترتيب سطور كل صفحات مصحف المدينة، وتوقيت كل كلمة لثمانية قرّاء، معمولين من الصفر ومجانًا لأي عمل غير تجاري.
+The line layout of every page of the Madinah Mushaf, and the start time of every word for eight Quran reciters, free for non-commercial work.
 
 صفحة المشروع · Project page: https://zadalmuslim.app/data/
 
 [العربية](#العربية) · [English](#english)
 
+<div dir="rtl">
+
 ## العربية
 
-بيانات عملها فريق تطبيق [زاد المسلم](https://zadalmuslim.app) من الصفر، ومعاها البرامج اللي طلّعتها:
+بيانات أعدّها فريق تطبيق [زاد المسلم](https://zadalmuslim.app) من الصفر، ومعها البرامج التي استُخدمت في إنتاجها:
 
-- **ترتيب سطور مصحف المدينة** (`data/mushaf-lines.json`): الـ 604 صفحة، وكل سطر فيه أنهي كلمات من أنهي آية. اتحسب من خطوط صفحات المصحف نفسها (QCF V1، طبعة 1405) ومن نص المصحف، من غير أي خدمة خارجية.
-- **توقيت كل كلمة في التلاوة** (`data/timings/<القارئ>.json`): إمتى كل كلمة بتبدأ في كل آية، لكل قارئ. اتعمل بنموذج تعرّف على الكلام العربي بيطابق حروف الآية على صوتها. ولما القارئ يعيد جملة، التوقيت بيسجّل الإعادة بالترتيب.
+- **ترتيب سطور مصحف المدينة النبوية** (`data/mushaf-lines.json`): طبعة مجمع الملك فهد لطباعة المصحف الشريف عام 1405هـ، بصفحاتها الـ604 كلها، مع بيان كلمات كل سطر والآيات التي تنتمي إليها. استُخرج الترتيب محليًّا من خطوط صفحات المصحف (QCF V1) ونص المصحف، دون الاعتماد على أي بيانات ترتيب سابقة.
+- **توقيت كلمات التلاوة** (`data/timings/<القارئ>.json`): زمن بدء كل كلمة من كل آية بالملّي ثانية، لثمانية قرّاء برواية حفص عن عاصم. أُعدّ بالمحاذاة القسرية بين حروف الآية وتلاوتها، باستخدام نموذج للتعرّف على الكلام العربي. وإذا أعاد القارئ بعض الكلمات سُجّلت الإعادة بترتيبها.
+
+القرّاء: مشاري راشد العفاسي، ومحمود خليل الحصري، والحصري (المصحف المعلّم)، ومحمد صديق المنشاوي (مرتّل)، وعبد الباسط عبد الصمد (مرتّل)، وماهر المعيقلي، وعبد الرحمن السديس، وسعود الشريم. وتُضاف توقيتات بروايتَي ورش وقالون في إصدار قادم بإذن الله.
 
 ### الرخصة
 
-البيانات اللي في `data/` برخصة [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ar):
+البيانات الموجودة في `data/` منشورة برخصة [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ar):
 
-- **مسموح** تستخدمها وتعدّل عليها وتنشرها في أي عمل غير تجاري، بشرط تكتب إنها من «زاد المسلم» وتحط رابط المشروع ده.
-- **التطبيق أو الموقع اللي فيه إعلانات أو اشتراك أو أي مقابل بيتحسب تجاري**، حتى لو تحميله ببلاش. لو عايز تستخدمها فيه، كلّمنا الأول على support@zadalmuslim.app.
+- **يحقّ لك** استخدامها وتعديلها ونشرها في أي عمل غير تجاري، بشرط نسبتها إلى «زاد المسلم» مع رابط هذا المشروع ورابط الرخصة، وبيان ما عدّلته فيها إن عدّلت. ويكفي سطر مثل:
+  > بيانات ترتيب المصحف وتوقيت الكلمات: زاد المسلم (https://github.com/Ah-Bassiouny/zad-quran-data)، برخصة CC BY-NC 4.0.
+- **التطبيق أو الموقع الذي فيه إعلانات أو اشتراك أو مشتريات داخلية أو أي مقابل يُعدّ تجاريًا**، ولو كان تحميله مجانيًا. فإن أردت استخدامها فيه، أو لم تتبيّن هل عملك تجاري، فراسلنا أولًا على support@zadalmuslim.app.
 
-**البرامج اللي في `tools/`** برخصة MIT (`tools/LICENSE`): أي حد يستخدمها في أي حاجة، حتى التجاري، بشرط يسيب ملف الرخصة معاها. بس البيانات اللي هنا بتفضل CC BY-NC.
+**البرامج الموجودة في `tools/`** منشورة برخصة MIT (`tools/LICENSE`): يحقّ لأي شخص استخدامها في أي غرض، ولو كان تجاريًا، بشرط الإبقاء على نص حقوق النشر والرخصة معها. أما البيانات فتبقى برخصة CC BY-NC 4.0.
 
-النص الكامل لرخصة البيانات في `LICENSE`، وشرحنا ليها في `NOTICE.md`. الرخصة دي على شغلنا إحنا بس. الخطوط والنص والتلاوات مش بتوعنا ومش موجودين هنا، وكل واحد منهم له رخصته (تحت).
+النص الكامل لرخصة البيانات في `LICENSE`، وفهمنا لها في `NOTICE.md`. والرخصة تشمل عملنا وحده: فخطوط المصحف ونصّه والتلاوات ليست من عملنا ولا توجد هنا، ولكلٍّ منها رخصته (انظر الجدول التالي). أما ترتيب السطور نفسه فهو ترتيب المصحف الذي طبعه المجمع، وعملنا هو استخراجه من خطوط المجمع ووضعه في هذه الصيغة.
 
-### اللي مش موجود هنا، وتجيبه منين
+### ما لا يتضمّنه المشروع، ومصادره
 
-| الحاجة | المصدر | ملاحظة |
+| المحتوى | المصدر | ملاحظة |
 |---|---|---|
-| خطوط صفحات المصحف `p1.ttf` … `p604.ttf` (QCF V1) | مجمع الملك فهد لطباعة المصحف الشريف | حقوقها للمجمع. حطّها في `fonts/` |
-| نص المصحف بالرسم العثماني | [Tanzil](https://tanzil.net) عن طريق [api.alquran.cloud](https://alquran.cloud) | `node tools/get-text.js` بيحطه في `text/quran.json` |
-| التلاوات، آية آية | [EveryAyah](https://everyayah.com) | `node tools/fetch-audio.js` بيحطها في `audio/` |
-| نموذج التعرّف على الكلام | [jonatasgrosman/wav2vec2-large-xlsr-53-arabic](https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-arabic) (Apache 2.0) | حطّه في `model/` |
+| خطوط صفحات المصحف (QCF V1، طبعة 1405هـ) | مجمع الملك فهد لطباعة المصحف الشريف | حقوقها للمجمع. سمّها `p1.ttf` … `p604.ttf` وضعها في `fonts/`، وتحقّق منها بالملف `fonts.sha256` |
+| نص المصحف بالرسم العثماني | [Tanzil](https://tanzil.net) عبر [api.alquran.cloud](https://alquran.cloud) | الأمر `node tools/get-text.js` يحفظه في `text/quran.json` |
+| التلاوات، آيةً آية | [EveryAyah](https://everyayah.com) | الأمر `node tools/fetch-audio.js` يحفظها في `audio/` |
+| نموذج التعرّف على الكلام | [jonatasgrosman/wav2vec2-large-xlsr-53-arabic](https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-arabic) (Apache 2.0) | يوضع في `model/` |
 
-### تستخدمها إزاي
+### طريقة الاستخدام
 
-تقدر تقرا أي ملف على طول من jsDelivr من غير ما تنزّل حاجة، مثلًا:
+يمكن قراءة أي ملف مباشرةً عبر jsDelivr دون الحاجة إلى تنزيل المستودع، مثل:
 
 ```
 https://cdn.jsdelivr.net/gh/Ah-Bassiouny/zad-quran-data@v1/data/mushaf-lines.json
 https://cdn.jsdelivr.net/gh/Ah-Bassiouny/zad-quran-data@v1/data/timings/Alafasy_128kbps.json
 ```
 
-`@v1` بيجيب آخر نسخة من الإصدار الأول، فالتصليحات بتوصلك لوحدها من غير ما شكل البيانات يتغيّر.
+تجلب اللاحقة `@v1` دائمًا أحدث إصدار من السلسلة 1.x، فتصلك التصحيحات تلقائيًا مع بقاء صيغة البيانات كما هي. وفي البحث العلمي يُفضَّل تثبيت إصدار بعينه، مثل `@1.0.1`.
 
-أمثلة بالكود، وشكل البيانات بالتفصيل، وطريقة إعادة البناء، في [القسم الإنجليزي](#use-it) تحت.
+**صيغة البيانات باختصار:**
 
-### لو لقيت غلط
+- في `mushaf-lines.json` مصفوفة لكل صفحة، وفيها عنصر لكل سطر: رقم السطر، ثم عرضه، ثم مقاطع الكلمات. وكل مقطع يبدأ بالسورة والآية ورقم أول كلمة، تليها رموز الكلمات في خط تلك الصفحة. فالسطر الثاني من الصفحة الأولى مثلًا هو الآية الأولى من الفاتحة: أربع كلمات ثم رقم الآية.
+- في ملفات التوقيت لكل آية مصفوفة بزمن بدء كل كلمة، فإن أعاد القارئ بعض الكلمات صارت أزواجًا من رقم الكلمة وزمنها بترتيب النطق.
 
-افتح [Issue](https://github.com/Ah-Bassiouny/zad-quran-data/issues/new/choose) واكتب السورة والآية والقارئ، وإيه اللي مش مظبوط. وشوف [CONTRIBUTING.md](CONTRIBUTING.md) لو عايز تضيف قارئ.
+تجد أمثلة الكود، وشرح الصيغة بالتفصيل، وطريقة إعادة البناء، في [القسم الإنجليزي](#use-it) أدناه.
+
+### إن وجدت خطأً
+
+افتح [بلاغًا (Issue)](https://github.com/Ah-Bassiouny/zad-quran-data/issues/new/choose) واذكر السورة والآية والقارئ (أو الصفحة والسطر في أخطاء الترتيب)، وموضع الخطأ. وإن أردت إضافة قارئ فانظر [CONTRIBUTING.md](CONTRIBUTING.md).
+
+</div>
 
 ## English
 
-Data made from scratch by the team behind the [Zad Almuslim](https://zadalmuslim.app) app, with the programs that made it:
+Data made from scratch by the team behind the [Zad Almuslim](https://zadalmuslim.app) app, with the programs used to make it:
 
-- **The line layout of the Madinah mushaf** (`data/mushaf-lines.json`): all 604 pages, and which words of which ayah are on each line. Worked out from the mushaf's own page fonts (QCF V1, the 1405 print) and the text, with no outside service.
-- **Word timings for recitations** (`data/timings/<folder>.json`): when each word of each ayah starts, per reciter. Made with an Arabic speech model that forces each ayah's letters onto its sound. When a reciter goes back and repeats words, the repeat is recorded in order.
+- **The line layout of the Madinah Mushaf** (`data/mushaf-lines.json`): all 604 pages of the King Fahd Complex print of 1405 AH, and which words of which ayah are on each line. Computed locally from the Complex's page fonts (QCF V1) and the Tanzil text, without any existing layout dataset or API.
+- **Word timings for recitations** (`data/timings/<folder>.json`): the start time of each word of each ayah, in milliseconds, for eight reciters in the Hafs riwayah. Made by CTC forced alignment of each ayah's text to its recording, with an Arabic wav2vec2 speech model. When a reciter goes back and repeats words, the repeat is recorded in order.
 
 ### License
 
 The data in `data/` is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/):
 
-- **You may** use, change and share them in any non-commercial work, as long as you credit "Zad Almuslim" and link to this project.
-- **An app or site with ads, a subscription or any other payment counts as commercial**, even when it is free to download. To use the data there, write to us first at support@zadalmuslim.app.
+- **You may** use, adapt and share it in any non-commercial work, as long as you credit "Zad Almuslim" with a link to this project and to the license, and say if you changed it. A line like this is enough:
+  > Mushaf layout and word timings: Zad Almuslim (https://github.com/Ah-Bassiouny/zad-quran-data), CC BY-NC 4.0.
+- **An app or site with ads, a subscription, in-app purchases or any other payment counts as commercial**, even when it is free to download. To use the data there, or if you are unsure whether your work is commercial, write to us first at support@zadalmuslim.app.
 
-**The programs in `tools/`** are under the MIT License (`tools/LICENSE`): anyone may use them for anything, commercial included, as long as they keep that notice. The data here stays under CC BY-NC 4.0.
+**The programs in `tools/`** are under the MIT License (`tools/LICENSE`): anyone may use them for any purpose, commercial included, as long as the copyright and license notice is kept. The data stays under CC BY-NC 4.0.
 
-The full data license is in `LICENSE`, and our notes on it in `NOTICE.md`. The license covers our own work only. The fonts, the text and the recitations are not ours, are not included, and each has its own terms (below).
+The full data license is in `LICENSE`, and how we read it in `NOTICE.md`. The license covers our own work only. The fonts, the text and the recitations are not ours, are not included, and each has its own terms (below). The line arrangement itself is that of the mushaf printed by the Complex; our work is extracting it from the Complex's fonts and putting it in this form.
 
 ### Not included, and where to get it
 
 | What | Source | Note |
 |---|---|---|
-| Mushaf page fonts `p1.ttf` … `p604.ttf` (QCF V1) | King Fahd Glorious Quran Printing Complex | © the Complex. Put them in `fonts/` |
+| Mushaf page fonts (QCF V1, the 1405 AH print) | King Fahd Glorious Quran Printing Complex | © the Complex. Name them `p1.ttf` … `p604.ttf`, put them in `fonts/`, and check them with `cd fonts && sha256sum -c ../fonts.sha256` |
 | Uthmani text | [Tanzil](https://tanzil.net) via [api.alquran.cloud](https://alquran.cloud) | `node tools/get-text.js` writes `text/quran.json` |
 | Recitations, one file per ayah | [EveryAyah](https://everyayah.com) | `node tools/fetch-audio.js` writes `audio/` |
-| Speech model | [jonatasgrosman/wav2vec2-large-xlsr-53-arabic](https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-arabic) (Apache 2.0) | Put it in `model/` |
+| Speech model | [jonatasgrosman/wav2vec2-large-xlsr-53-arabic](https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-arabic) (Apache 2.0) | `huggingface-cli download jonatasgrosman/wav2vec2-large-xlsr-53-arabic --local-dir model` |
 
 ### Use it
 
-Every file can be read straight from jsDelivr, nothing to install. `@v1` always gives the latest 1.x release: fixes reach you, the format stays the same.
+Every file can be read straight from jsDelivr, nothing to install. `@v1` always gives the latest 1.x release: fixes reach you, and the format stays the same. For research, pin a release instead, such as `@1.0.1`.
+
+In a browser, or a Node ES module (`.mjs`):
 
 ```js
 const base = "https://cdn.jsdelivr.net/gh/Ah-Bassiouny/zad-quran-data@v1/data";
@@ -111,9 +126,10 @@ Or download a release from [Releases](https://github.com/Ah-Bassiouny/zad-quran-
 
 | | |
 |---|---|
-| Pages | 604 (the 1405 Madinah print, 15 lines a page) |
+| Pages | 604 (the 1405 AH Madinah print): 15 lines a page, 8 on pages 1 and 2 |
 | Ayahs | 6236 |
-| Reciters with word timings | 8, Hafs. Warsh and Qalun are coming |
+| Reciters with word timings | 8, Hafs. Warsh and Qalun timings are planned for 1.1.0 |
+| Size | `mushaf-lines.json` about 720 KB; 460 to 630 KB per reciter |
 
 ### Data format
 
@@ -125,37 +141,50 @@ Or download a release from [Releases](https://github.com/Ah-Bassiouny/zad-quran-
 [line, width, [surah, ayah, word, glyphs...], ...]
 ```
 
-`width` is the line's width in hundredths of an em of that page's font. Each run holds the glyphs of consecutive words of one ayah, starting at word number `word`; the ayah number counts as the word after the last. Words are split on spaces, with pause marks (ۖ ۗ ۚ …) kept with their word and the hizb sign ۞ with the next one (`splitWords` in `tools/build-mushaf-lines.js`).
+For example, line 2 of page 1 is `[2, 546, [1, 1, 1, "ﭑ", "ﭒ", "ﭓ", "ﭔ", "ﭕ"]]`: Al-Fatihah 1:1, its four words, then the ayah number.
 
-Pages 1, 2, 454 and 604 are set by hand as printed in the 1405 edition, because their lines are centred or the font widths don't settle them. Later prints of the Complex break a few lines elsewhere.
+- `width` is the line's width in hundredths of an em of that page's font.
+- Each run holds consecutive words of one ayah, starting at word number `word`. There is one string per word, and the ayah number counts as the word after the last, so the last string of an ayah's final run is its number.
+- The strings are character codes of that page's QCF V1 font (from U+FB51 on), not Unicode Arabic text: they show the word only in `p<page>.ttf`. A string can hold several codes: the word, plus one for each pause mark on it, plus the hizb sign ۞ before it. Three words are drawn in two pieces (`WORDS_IN_TWO_PIECES` in `tools/build-mushaf-lines.js`).
+- Words are the text split on spaces, with pause marks (ۖ ۗ ۚ …) kept with their word, the hizb sign ۞ with the next word, and إِلْ joined to the word after it (`splitWords`). The timings use the same words.
+
+The line breaks follow from the fonts' own glyph widths. Pages 1, 2, 454 and 604 are set by hand as printed in the 1405 AH edition, because their lines are centered or the widths don't settle them. Later prints of the Complex break a few lines elsewhere.
 
 **`data/timings/<folder>.json`**: `[surah][ayah]` (zero-based) is either
 
 - `[start, start, ...]`: the start of each word in milliseconds from the beginning of that ayah's file, or
 - `[[word, start], ...]`: when the reciter repeats words, every word each time it is said, in the order said (`word` counts from 1).
 
-Each start is moved 40 ms earlier than where the model places the word (`LEAD_MS` in `tools/build-timings.js`), so a highlight lands as the word is heard rather than just after.
+Times are multiples of 20 ms, one frame of the model. Each start is moved 40 ms earlier than where the model places the word (`LEAD_MS` in `tools/build-timings.js`, never below 0), so a highlight lands as the word is heard rather than just after.
 
 `<folder>` is the reciter's folder name on EveryAyah, and the times are for those files.
 
 | Folder | Reciter |
 |---|---|
-| `Alafasy_128kbps` | Mishary Alafasy |
+| `Alafasy_128kbps` | Mishary Rashid Alafasy |
 | `Husary_128kbps` | Mahmoud Khalil Al-Husary |
-| `Husary_Muallim_128kbps` | Mahmoud Khalil Al-Husary, teaching recitation |
-| `Minshawy_Murattal_128kbps` | Mohamed Siddiq Al-Minshawy |
-| `Abdul_Basit_Murattal_192kbps` | Abdul Basit Abdul Samad |
+| `Husary_Muallim_128kbps` | Mahmoud Khalil Al-Husary (Muallim, teaching) |
+| `Minshawy_Murattal_128kbps` | Mohamed Siddiq Al-Minshawy (Murattal) |
+| `Abdul_Basit_Murattal_192kbps` | Abdul Basit Abdul Samad (Murattal) |
 | `MaherAlMuaiqly128kbps` | Maher Al-Muaiqly |
 | `Abdurrahmaan_As-Sudais_192kbps` | Abdurrahman As-Sudais |
 | `Saood_ash-Shuraym_128kbps` | Saud Ash-Shuraim |
 
+### Quality and limitations
+
+- Rebuilt from the fonts with `tools/build-mushaf-lines.js`, the layout comes out identical to the published file.
+- In every timing file, each ayah has exactly the words of the layout, and the starts never go backwards.
+- Repeats were checked on 50 random ayahs with repeats per reciter (400 in all): the model transcribed each repeated part, and the words it heard were the words recorded.
+- A few recordings on EveryAyah also hold the ayah after them (listed in the [changelog](CHANGELOG.md)). Their timings end at the ayah's last word, and the extra recitation in the file is left untimed.
+- Where a letter is drawn out long, or words are joined in recitation, a start can be off by part of a word. Please [report](https://github.com/Ah-Bassiouny/zad-quran-data/issues/new?template=timing.yml) any ayah that sounds wrong.
+
 ### Rebuilding
 
-Node 18 or later. For the timings also Python 3.12 with `torch`, `torchaudio`, `transformers`, `soundfile` and `numpy`; a CUDA graphics card makes it about ten times faster.
+Node 18 or later. For the timings also Python 3.12 with the packages in `requirements.txt`. An NVIDIA GPU with CUDA makes it about ten times faster; without one it runs on the CPU.
 
 ```
 node tools/get-text.js
-node tools/build-mushaf-lines.js --fonts fonts --text text/quran.json --out data/mushaf-lines.json
+node tools/build-mushaf-lines.js
 
 node tools/make-words.js
 node tools/fetch-audio.js text/quran.json Alafasy_128kbps
@@ -163,11 +192,13 @@ python tools/align.py words.json Alafasy_128kbps
 node tools/build-timings.js Alafasy_128kbps
 ```
 
-`align.py` keeps each finished surah in `out/<folder>/`, so it can be stopped and run again. `tools/hear.py` prints what the model hears in an ayah, to check a timing by ear; `tools/score.js` compares two sets of timings.
+`align.py` keeps each finished surah in `out/<folder>/`, so it can be stopped and run again. `python tools/hear.py <folder> <surah> <ayah>` prints what the model hears in an ayah, to check a timing by ear. `node tools/score.js out/<folder> data/timings/<folder>.json` compares two sets of timings.
+
+The text comes from an API and may change. To see whether a rebuild still matches, run `node tools/build-mushaf-lines.js --check data/mushaf-lines.json`.
 
 ### Found a mistake?
 
-Open an [issue](https://github.com/Ah-Bassiouny/zad-quran-data/issues/new/choose) with the surah, the ayah, the reciter and what is wrong. To add a reciter, see [CONTRIBUTING.md](CONTRIBUTING.md).
+Open an [issue](https://github.com/Ah-Bassiouny/zad-quran-data/issues/new/choose) with the surah, the ayah and the reciter (or the page and line for the layout) and what is wrong. To add a reciter, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Citing
 
