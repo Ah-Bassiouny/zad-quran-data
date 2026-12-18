@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Zad Almuslim mushaf data: the Madinah Mushaf line layout and word timings for Quran recitations"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-18
+authors:
+  - given-names: Ahmed
+    family-names: Bassiouny
+    affiliation: Zad Almuslim
+repository-code: "https://github.com/Ah-Bassiouny/zad-quran-data"
+url: "https://zadalmuslim.app/data/"
+license: CC-BY-NC-4.0
+keywords:
+  - Quran
+  - Mushaf
+  - Madinah Mushaf
+  - word timings
+  - forced alignment
+  - Quran recitation
+  - Arabic

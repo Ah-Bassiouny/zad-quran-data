@@ -1,0 +1,25 @@
+name: Word timing mistake · غلط في توقيت كلمة
+description: A word lights up too early, too late, or a repeat is wrong.
+labels: [timing]
+body:
+  - type: input
+    id: reciter
+    attributes:
+      label: Reciter folder · القارئ
+      placeholder: Alafasy_128kbps
+    validations:
+      required: true
+  - type: input
+    id: ayah
+    attributes:
+      label: Surah:ayah · السورة:الآية
+      placeholder: "2:255"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong · إيه الغلط
+      description: Which word, and what you hear at that moment. · أنهي كلمة، وإيه اللي بتسمعه وقتها.
+    validations:
+      required: true

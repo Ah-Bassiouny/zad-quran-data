@@ -1,0 +1,10 @@
+# Not ours, so not published: get them as README.md says.
+fonts/
+text/
+audio/
+model/
+# Made while working.
+out/
+words.json
+venv/
+node_modules/
