@@ -24,7 +24,8 @@ Project page · صفحة المشروع: https://zadalmuslim.app/data/
 البيانات الموجودة في `data/` منشورة برخصة [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ar):
 
 - **يحقّ لك** استخدامها وتعديلها ونشرها في أي عمل غير تجاري، بشرط نسبتها إلى «زاد المسلم» مع رابط هذا المشروع ورابط الرخصة، وبيان ما عدّلته فيها إن عدّلت. ويكفي سطر مثل:
-  > بيانات ترتيب المصحف وتوقيت الكلمات: زاد المسلم (https://github.com/Ah-Bassiouny/zad-quran-data)، برخصة CC BY-NC 4.0.
+  > بيانات ترتيب المصحف وتوقيت الكلمات: زاد المسلم، برخصة CC BY-NC 4.0.<br>
+  > https://github.com/Ah-Bassiouny/zad-quran-data
 - **التطبيق أو الموقع الذي فيه إعلانات أو اشتراك أو مشتريات داخلية أو أي مقابل يُعدّ تجاريًا**، ولو كان تحميله مجانيًا. فإن أردت استخدامها فيه، أو لم تتبيّن هل عملك تجاري، فراسلنا أولًا على support@zadalmuslim.app.
 
 **البرامج الموجودة في `tools/`** منشورة برخصة MIT (`tools/LICENSE`): يحقّ لأي شخص استخدامها في أي غرض، ولو كان تجاريًا، بشرط الإبقاء على نص حقوق النشر والرخصة معها. أما البيانات فتبقى برخصة CC BY-NC 4.0.
@@ -35,7 +36,7 @@ Project page · صفحة المشروع: https://zadalmuslim.app/data/
 
 | المحتوى | المصدر | ملاحظة |
 |---|---|---|
-| خطوط صفحات المصحف (QCF V1، طبعة 1405هـ) | مجمع الملك فهد لطباعة المصحف الشريف | حقوقها للمجمع. سمّها `p1.ttf` … `p604.ttf` وضعها في `fonts/`، وتحقّق منها بالملف `fonts.sha256` |
+| خطوط صفحات المصحف (QCF V1، طبعة 1405هـ) | مجمع الملك فهد لطباعة المصحف الشريف | حقوقها للمجمع. سمّها من `p1.ttf` إلى `p604.ttf` وضعها في المجلد `fonts/`، وتحقّق منها بالملف `fonts.sha256` |
 | نص المصحف بالرسم العثماني | [Tanzil](https://tanzil.net) عبر [api.alquran.cloud](https://alquran.cloud) | الأمر `node tools/get-text.js` يحفظه في `text/quran.json` |
 | التلاوات، آيةً آية | [EveryAyah](https://everyayah.com) | الأمر `node tools/fetch-audio.js` يحفظها في `audio/` |
 | نموذج التعرّف على الكلام | [jonatasgrosman/wav2vec2-large-xlsr-53-arabic](https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-arabic) (Apache 2.0) | يوضع في `model/` |
