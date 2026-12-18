@@ -1,12 +1,12 @@
 # بيانات زاد المسلم للمصحف · Zad Almuslim mushaf data
 
-[![Data: CC BY-NC 4.0](https://img.shields.io/badge/data-CC%20BY--NC%204.0-1f7a4d)](LICENSE) [![Tools: MIT](https://img.shields.io/badge/tools-MIT-c9a227)](tools/LICENSE) [![jsDelivr](https://data.jsdelivr.com/v1/package/gh/Ah-Bassiouny/zad-quran-data/badge)](https://www.jsdelivr.com/package/gh/Ah-Bassiouny/zad-quran-data) ![604 pages](https://img.shields.io/badge/mushaf-604%20pages-1f7a4d) ![8 reciters](https://img.shields.io/badge/word%20timings-8%20reciters-1f7a4d)
+[![Data: CC BY-NC 4.0](https://img.shields.io/badge/data-CC%20BY--NC%204.0-1f7a4d)](LICENSE) [![Tools: MIT](https://img.shields.io/badge/tools-MIT-c9a227)](tools/LICENSE) ![604 pages](https://img.shields.io/badge/mushaf-604%20pages-1f7a4d) ![8 reciters](https://img.shields.io/badge/word%20timings-8%20reciters-1f7a4d)
 
 The line layout of every page of the Madinah Mushaf, and the start time of every word for eight Quran reciters, free for non-commercial work.
 
-صفحة المشروع · Project page: https://zadalmuslim.app/data/
+Project page · صفحة المشروع: https://zadalmuslim.app/data/
 
-[العربية](#العربية) · [English](#english)
+[English](#english) · [العربية](#العربية)
 
 <div dir="rtl">
 
@@ -15,7 +15,7 @@ The line layout of every page of the Madinah Mushaf, and the start time of every
 بيانات أعدّها فريق تطبيق [زاد المسلم](https://zadalmuslim.app) من الصفر، ومعها البرامج التي استُخدمت في إنتاجها:
 
 - **ترتيب سطور مصحف المدينة النبوية** (`data/mushaf-lines.json`): طبعة مجمع الملك فهد لطباعة المصحف الشريف عام 1405هـ، بصفحاتها الـ604 كلها، مع بيان كلمات كل سطر والآيات التي تنتمي إليها. استُخرج الترتيب محليًّا من خطوط صفحات المصحف (QCF V1) ونص المصحف، دون الاعتماد على أي بيانات ترتيب سابقة.
-- **توقيت كلمات التلاوة** (`data/timings/<القارئ>.json`): زمن بدء كل كلمة من كل آية بالملّي ثانية، لثمانية قرّاء برواية حفص عن عاصم. أُعدّ بالمحاذاة القسرية بين حروف الآية وتلاوتها، باستخدام نموذج للتعرّف على الكلام العربي. وإذا أعاد القارئ بعض الكلمات سُجّلت الإعادة بترتيبها.
+- **توقيت كلمات التلاوة** (في المجلد `data/timings/`، ملف لكل قارئ): زمن بدء كل كلمة من كل آية بالملّي ثانية، لثمانية قرّاء برواية حفص عن عاصم. أُعدّ بالمحاذاة القسرية بين حروف الآية وتلاوتها، باستخدام نموذج للتعرّف على الكلام العربي. وإذا أعاد القارئ بعض الكلمات سُجّلت الإعادة بترتيبها.
 
 القرّاء: مشاري راشد العفاسي، ومحمود خليل الحصري، والحصري (المصحف المعلّم)، ومحمد صديق المنشاوي (مرتّل)، وعبد الباسط عبد الصمد (مرتّل)، وماهر المعيقلي، وعبد الرحمن السديس، وسعود الشريم. وتُضاف توقيتات بروايتَي ورش وقالون في إصدار قادم بإذن الله.
 
