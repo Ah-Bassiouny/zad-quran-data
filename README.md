@@ -50,7 +50,7 @@ https://cdn.jsdelivr.net/gh/Ah-Bassiouny/zad-quran-data@v1/data/mushaf-lines.jso
 https://cdn.jsdelivr.net/gh/Ah-Bassiouny/zad-quran-data@v1/data/timings/Alafasy_128kbps.json
 ```
 
-تجلب اللاحقة `@v1` دائمًا أحدث إصدار من السلسلة 1.x، فتصلك التصحيحات تلقائيًا مع بقاء صيغة البيانات كما هي. وفي البحث العلمي يُفضَّل تثبيت إصدار بعينه، مثل `@1.0.1`.
+تجلب الروابط التي فيها `zad-quran-data@v1` دائمًا أحدث نسخة من الإصدار الأول، فتصلك التصحيحات تلقائيًا مع بقاء صيغة البيانات كما هي. وفي البحث العلمي يُفضَّل تثبيت نسخة بعينها، مثل `zad-quran-data@1.0.1`.
 
 **صيغة البيانات باختصار:**
 
