@@ -26,7 +26,7 @@ Project page · صفحة المشروع: https://zadalmuslim.app/data/
 - **يحقّ لك** استخدامها وتعديلها ونشرها في أي عمل غير تجاري، بشرط نسبتها إلى «زاد المسلم» مع رابط هذا المشروع ورابط الرخصة، وبيان ما عدّلته فيها إن عدّلت. ويكفي سطر مثل:
   > بيانات ترتيب المصحف وتوقيت الكلمات: زاد المسلم، برخصة CC BY-NC 4.0.<br>
   > https://github.com/Ah-Bassiouny/zad-quran-data
-- **التطبيق أو الموقع الذي فيه إعلانات أو اشتراك أو مشتريات داخلية أو أي مقابل يُعدّ تجاريًا**، ولو كان تحميله مجانيًا. فإن أردت استخدامها فيه، أو لم تتبيّن هل عملك تجاري، فراسلنا أولًا على support@zadalmuslim.app.
+- **التطبيق أو الموقع الذي فيه إعلانات أو اشتراك أو مشتريات داخلية أو أي مقابل يُعدّ تجاريًا**، ولو كان تحميله مجانيًا. أما قبول التبرعات الاختيارية التي لا يُعطى المتبرّع شيئًا في مقابلها فلا يجعل العمل تجاريًا. فإن أردت استخدام البيانات في عمل تجاري، أو لم تتبيّن هل عملك تجاري، فراسلنا أولًا على support@zadalmuslim.app.
 
 **البرامج الموجودة في `tools/`** منشورة برخصة MIT (`tools/LICENSE`): يحقّ لأي شخص استخدامها في أي غرض، ولو كان تجاريًا، بشرط الإبقاء على نص حقوق النشر والرخصة معها. أما البيانات فتبقى برخصة CC BY-NC 4.0.
 
@@ -78,7 +78,7 @@ The data in `data/` is licensed under [CC BY-NC 4.0](https://creativecommons.org
 
 - **You may** use, adapt and share it in any non-commercial work, as long as you credit "Zad Almuslim" with a link to this project and to the license, and say if you changed it. A line like this is enough:
   > Mushaf layout and word timings: Zad Almuslim (https://github.com/Ah-Bassiouny/zad-quran-data), CC BY-NC 4.0.
-- **An app or site with ads, a subscription, in-app purchases or any other payment counts as commercial**, even when it is free to download. To use the data there, or if you are unsure whether your work is commercial, write to us first at support@zadalmuslim.app.
+- **An app or site with ads, a subscription, in-app purchases or any other payment counts as commercial**, even when it is free to download. Accepting voluntary donations, with nothing given in return, does not make a work commercial. To use the data in a commercial work, or if you are unsure whether your work is commercial, write to us first at support@zadalmuslim.app.
 
 **The programs in `tools/`** are under the MIT License (`tools/LICENSE`): anyone may use them for any purpose, commercial included, as long as the copyright and license notice is kept. The data stays under CC BY-NC 4.0.
 

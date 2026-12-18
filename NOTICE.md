@@ -19,7 +19,8 @@ This is how we, the licensor, read it. If you are unsure, ask us.
   "Mushaf layout and word timings: Zad Almuslim (https://github.com/Ah-Bassiouny/zad-quran-data), CC BY-NC 4.0."
 - Non-commercial use only. We read "NonCommercial" (Section 1(i) of the license) as
   ruling out any app, site or service with ads, a subscription, in-app purchases or any
-  other payment, even when it is free to download. For such use, ask us first:
+  other payment, even when it is free to download. Voluntary donations, with nothing given
+  in return, do not make a work commercial. For commercial use, ask us first:
   support@zadalmuslim.app
 
 ## What the license covers
