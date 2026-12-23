@@ -87,12 +87,18 @@ def targets_for(words, vocab, opening):
 
 
 def _frame_length(h):
-    """Length in bytes of the MPEG-1 Layer III frame whose header is h, or 0 if h is not one."""
-    if len(h) < 4 or h[0] != 0xFF or (h[1] & 0xFE) != 0xFA:
+    """Length in bytes of the MPEG Layer III frame whose header is h, or 0 if h is not one."""
+    if len(h) < 4 or h[0] != 0xFF or (h[1] & 0xE6) != 0xE2:
         return 0
-    kbps = [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320, 0][h[2] >> 4]
-    hz = [44100, 48000, 32000, 0][(h[2] >> 2) & 3]
-    return 144000 * kbps // hz + ((h[2] >> 1) & 1) if kbps and hz else 0
+    version = (h[1] >> 3) & 3  # 3 is MPEG-1, 2 is MPEG-2, 0 is MPEG-2.5 (Abdul Basit in Warsh, 11 kHz)
+    if version == 1:
+        return 0
+    if version == 3:
+        kbps = [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320, 0][h[2] >> 4]
+    else:
+        kbps = [0, 8, 16, 24, 32, 40, 48, 56, 64, 80, 96, 112, 128, 144, 160, 0][h[2] >> 4]
+    hz = [44100, 48000, 32000, 0][(h[2] >> 2) & 3] // {3: 1, 2: 2, 0: 4}[version]
+    return (144000 if version == 3 else 72000) * kbps // hz + ((h[2] >> 1) & 1) if kbps and hz else 0
 
 
 def clean_mp3(path):

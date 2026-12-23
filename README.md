@@ -1,8 +1,8 @@
 # بيانات زاد المسلم للمصحف · Zad Almuslim mushaf data
 
-[![Data: CC BY-NC 4.0](https://img.shields.io/badge/data-CC%20BY--NC%204.0-1f7a4d)](LICENSE) [![Tools: MIT](https://img.shields.io/badge/tools-MIT-c9a227)](tools/LICENSE) ![604 pages](https://img.shields.io/badge/mushaf-604%20pages-1f7a4d) ![8 reciters](https://img.shields.io/badge/word%20timings-8%20reciters-1f7a4d)
+[![Data: CC BY-NC 4.0](https://img.shields.io/badge/data-CC%20BY--NC%204.0-1f7a4d)](LICENSE) [![Tools: MIT](https://img.shields.io/badge/tools-MIT-c9a227)](tools/LICENSE) ![604 pages](https://img.shields.io/badge/mushaf-604%20pages-1f7a4d) ![19 recitations](https://img.shields.io/badge/word%20timings-19%20recitations-1f7a4d)
 
-The line layout of every page of the Madinah Mushaf, and the start time of every word for eight Quran reciters, free for non-commercial work.
+The line layout of every page of the Madinah Mushaf, and the start time of every word in 19 Quran recitations, in the narrations of Hafs, Warsh and Qalun, free for non-commercial work.
 
 Project page · صفحة المشروع: https://zadalmuslim.app/data/
 
@@ -15,9 +15,13 @@ Project page · صفحة المشروع: https://zadalmuslim.app/data/
 بيانات أعدّها فريق تطبيق [زاد المسلم](https://zadalmuslim.app) من الصفر، ومعها البرامج التي استُخدمت في إنتاجها:
 
 - **ترتيب سطور مصحف المدينة النبوية** (`data/mushaf-lines.json`): طبعة مجمع الملك فهد لطباعة المصحف الشريف عام 1405هـ، بصفحاتها الـ604 كلها، مع بيان كلمات كل سطر والآيات التي تنتمي إليها. استُخرج الترتيب محليًّا من خطوط صفحات المصحف (QCF V1) ونص المصحف، دون الاعتماد على أي بيانات ترتيب سابقة.
-- **توقيت كلمات التلاوة** (في المجلد `data/timings/`، ملف لكل قارئ): زمن بدء كل كلمة من كل آية بالملّي ثانية، لثمانية قرّاء برواية حفص عن عاصم. أُعدّ بالمحاذاة القسرية بين حروف الآية وتلاوتها، باستخدام نموذج للتعرّف على الكلام العربي. وإذا أعاد القارئ بعض الكلمات سُجّلت الإعادة بترتيبها.
+- **توقيت كلمات التلاوة** (في المجلد `data/timings/`، ملف لكل قارئ): زمن بدء كل كلمة من كل آية بالملّي ثانية، في 19 تلاوة: 8 برواية حفص عن عاصم، و6 برواية ورش عن نافع، و5 برواية قالون عن نافع. أُعدّ بالمحاذاة القسرية بين حروف الآية وتلاوتها، باستخدام نموذج للتعرّف على الكلام العربي. وإذا أعاد القارئ بعض الكلمات سُجّلت الإعادة بترتيبها.
 
-القرّاء: مشاري راشد العفاسي، ومحمود خليل الحصري، والحصري (المصحف المعلّم)، ومحمد صديق المنشاوي (مرتّل)، وعبد الباسط عبد الصمد (مرتّل)، وماهر المعيقلي، وعبد الرحمن السديس، وسعود الشريم. وتُضاف توقيتات بروايتَي ورش وقالون في إصدار قادم بإذن الله.
+القرّاء برواية حفص: مشاري راشد العفاسي، ومحمود خليل الحصري، والحصري (المصحف المعلّم)، ومحمد صديق المنشاوي (مرتّل)، وعبد الباسط عبد الصمد (مرتّل)، وماهر المعيقلي، وعبد الرحمن السديس، وسعود الشريم.
+
+وبرواية ورش: محمود خليل الحصري، وعبد الباسط عبد الصمد، وعمر القزابري، والعيون الكوشي، وياسين الجزائري، وإبراهيم الدوسري. وبرواية قالون: محمود خليل الحصري، وعلي الحذيفي، والدوكالي محمد العالم، وطارق دعوب، ووليد النائحي.
+
+تلاوات ورش وقالون من موقع MP3Quran، ملفٌّ لكل سورة، فالأزمنة فيها من بداية ملف السورة. والآيات فيها مرقّمة بالعدّ المدني الأخير الذي طُبع عليه مصحفا الروايتين (6214 آية)، والكلمات هي كلمات نص المجمع لكل رواية.
 
 ### الرخصة
 
@@ -39,6 +43,8 @@ Project page · صفحة المشروع: https://zadalmuslim.app/data/
 | خطوط صفحات المصحف (QCF V1، طبعة 1405هـ) | مجمع الملك فهد لطباعة المصحف الشريف | حقوقها للمجمع. سمّها من `p1.ttf` إلى `p604.ttf` وضعها في المجلد `fonts/`، وتحقّق منها بالملف `fonts.sha256` |
 | نص المصحف بالرسم العثماني | [Tanzil](https://tanzil.net) عبر [api.alquran.cloud](https://alquran.cloud) | الأمر `node tools/get-text.js` يحفظه في `text/quran.json` |
 | التلاوات، آيةً آية | [EveryAyah](https://everyayah.com) | الأمر `node tools/fetch-audio.js` يحفظها في `audio/` |
+| نص روايتي ورش وقالون | مجمع الملك فهد: ملف Word في [warsh-3.0.zip](https://qurancomplex.gov.sa/fonts/warsh) و[qalun-3.0.zip](https://qurancomplex.gov.sa/fonts/qalun) | الأمر `node tools/make-riwaya-words.js` يستخرج كلماته إلى `text/` |
+| تلاوات ورش وقالون، سورةً سورة، وأزمنة آياتها | [MP3Quran](https://mp3quran.net) | الأمر `node tools/fetch-riwaya.js` يحفظها في `audio/` و`text/` |
 | نموذج التعرّف على الكلام | [jonatasgrosman/wav2vec2-large-xlsr-53-arabic](https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-arabic) (Apache 2.0) | يوضع في `model/` |
 
 ### طريقة الاستخدام
@@ -56,6 +62,7 @@ https://cdn.jsdelivr.net/gh/Ah-Bassiouny/zad-quran-data@v1/data/timings/Alafasy_
 
 - في `mushaf-lines.json` مصفوفة لكل صفحة، وفيها عنصر لكل سطر: رقم السطر، ثم عرضه، ثم مقاطع الكلمات. وكل مقطع يبدأ بالسورة والآية ورقم أول كلمة، تليها رموز الكلمات في خط تلك الصفحة. فالسطر الثاني من الصفحة الأولى مثلًا هو الآية الأولى من الفاتحة: أربع كلمات ثم رقم الآية.
 - في ملفات التوقيت لكل آية مصفوفة بزمن بدء كل كلمة، فإن أعاد القارئ بعض الكلمات صارت أزواجًا من رقم الكلمة وزمنها بترتيب النطق.
+- ملفات ورش وقالون بالصيغة نفسها، واسم كل ملف يبدأ باسم الرواية، مثل `warsh_husary.json`. والأزمنة فيها من بداية ملف السورة على MP3Quran، والآيات بترقيم الرواية.
 
 تجد أمثلة الكود، وشرح الصيغة بالتفصيل، وطريقة إعادة البناء، في [القسم الإنجليزي](#use-it) أدناه.
 
@@ -70,7 +77,7 @@ https://cdn.jsdelivr.net/gh/Ah-Bassiouny/zad-quran-data@v1/data/timings/Alafasy_
 Data made from scratch by the team behind the [Zad Almuslim](https://zadalmuslim.app) app, with the programs used to make it:
 
 - **The line layout of the Madinah Mushaf** (`data/mushaf-lines.json`): all 604 pages of the King Fahd Complex print of 1405 AH, and which words of which ayah are on each line. Computed locally from the Complex's page fonts (QCF V1) and the Tanzil text, without any existing layout dataset or API.
-- **Word timings for recitations** (`data/timings/<folder>.json`): the start time of each word of each ayah, in milliseconds, for eight reciters in the Hafs riwayah. Made by CTC forced alignment of each ayah's text to its recording, with an Arabic wav2vec2 speech model. When a reciter goes back and repeats words, the repeat is recorded in order.
+- **Word timings for recitations** (`data/timings/<folder>.json`): the start time of each word of each ayah, in milliseconds, in 19 recitations: eight in the Hafs narration, six in Warsh and five in Qalun. Made by CTC forced alignment of each ayah's text to its recording, with an Arabic wav2vec2 speech model. When a reciter goes back and repeats words, the repeat is recorded in order.
 
 ### License
 
@@ -91,6 +98,8 @@ The full data license is in `LICENSE`, and how we read it in `NOTICE.md`. The li
 | Mushaf page fonts (QCF V1, the 1405 AH print) | King Fahd Glorious Quran Printing Complex | © the Complex. Name them `p1.ttf` … `p604.ttf`, put them in `fonts/`, and check them with `cd fonts && sha256sum -c ../fonts.sha256` |
 | Uthmani text | [Tanzil](https://tanzil.net) via [api.alquran.cloud](https://alquran.cloud) | `node tools/get-text.js` writes `text/quran.json` |
 | Recitations, one file per ayah | [EveryAyah](https://everyayah.com) | `node tools/fetch-audio.js` writes `audio/` |
+| The Warsh and Qalun text | King Fahd Complex: the Word document in [warsh-3.0.zip](https://qurancomplex.gov.sa/fonts/warsh) and [qalun-3.0.zip](https://qurancomplex.gov.sa/fonts/qalun) | `node tools/make-riwaya-words.js` writes its words to `text/` |
+| Warsh and Qalun recitations, one file per surah, and when each ayah begins | [MP3Quran](https://mp3quran.net) | `node tools/fetch-riwaya.js` writes `audio/` and `text/` |
 | Speech model | [jonatasgrosman/wav2vec2-large-xlsr-53-arabic](https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-arabic) (Apache 2.0) | `huggingface-cli download jonatasgrosman/wav2vec2-large-xlsr-53-arabic --local-dir model` |
 
 ### Use it
@@ -128,9 +137,9 @@ Or download a release from [Releases](https://github.com/Ah-Bassiouny/zad-quran-
 | | |
 |---|---|
 | Pages | 604 (the 1405 AH Madinah print): 15 lines a page, 8 on pages 1 and 2 |
-| Ayahs | 6236 |
-| Reciters with word timings | 8, Hafs. Warsh and Qalun timings are planned for 1.1.0 |
-| Size | `mushaf-lines.json` about 720 KB; 460 to 630 KB per reciter |
+| Ayahs | 6236 in Hafs; 6214 in Warsh and Qalun (the later Madinan count) |
+| Recitations with word timings | 19: 8 in Hafs, 6 in Warsh, 5 in Qalun |
+| Size | `mushaf-lines.json` about 720 KB; 460 to 720 KB per recitation |
 
 ### Data format
 
@@ -171,11 +180,34 @@ Times are multiples of 20 ms, one frame of the model. Each start is moved 40 ms 
 | `Abdurrahmaan_As-Sudais_192kbps` | Abdurrahman As-Sudais |
 | `Saood_ash-Shuraym_128kbps` | Saud Ash-Shuraim |
 
+**`data/timings/warsh_<name>.json` and `qalun_<name>.json`**: the same format, for recitations in Warsh and Qalun, with three differences:
+
+- The recordings are MP3Quran's, one file per surah, and the times are from the start of that file: what comes before the first ayah (the isti'adha and the basmala) is included.
+- Surahs and ayahs are numbered as in the narration's mushaf (the later Madinan count, 6214 ayahs), not as in Hafs.
+- The words are the King Fahd Complex's text of the narration split on spaces. The surah headers, the basmala above a surah and the ayah numbers are not counted.
+
+| File | Narration | Reciter | Recording of surah SSS |
+|---|---|---|---|
+| `warsh_husary` | Warsh | Mahmoud Khalil Al-Husary | `https://cdn.mp3quran.net/audio/mahmoud-husary/r3/SSS.mp3` |
+| `warsh_abdulbasit` | Warsh | Abdul Basit Abdul Samad | `https://cdn.mp3quran.net/audio/abdulbasit-abdulsamad/r2/SSS.mp3` |
+| `warsh_kazabri` | Warsh | Omar Al-Kazabri | `https://cdn.mp3quran.net/audio/omar-kazabri/r1/SSS.mp3` |
+| `warsh_kouchi` | Warsh | Laayoun El Kouchi | `https://cdn.mp3quran.net/audio/laayoun-kouchi/r1/SSS.mp3` |
+| `warsh_yassin` | Warsh | Yassin Al-Jazairi | `https://cdn.mp3quran.net/audio/yassen-jazairi/r1/SSS.mp3` |
+| `warsh_dosari` | Warsh | Ibrahim Al-Dosari | `https://cdn.mp3quran.net/audio/ibrahim-dosari/r1/SSS.mp3` |
+| `qalun_husary` | Qalun | Mahmoud Khalil Al-Husary | `https://cdn.mp3quran.net/audio/mahmoud-husary/r5/SSS.mp3` |
+| `qalun_hudhaifi` | Qalun | Ali Al-Hudhaifi | `https://cdn.mp3quran.net/audio/ali-hudhaifi/r2/SSS.mp3` |
+| `qalun_dokali` | Qalun | Al-Dokali Muhammad Al-Alim | `https://cdn.mp3quran.net/audio/dokali-alim/r1/SSS.mp3` |
+| `qalun_daawob` | Qalun | Tariq Daawob | `https://cdn.mp3quran.net/audio/tareq-daawob/r1/SSS.mp3` |
+| `qalun_naehi` | Qalun | Waleed Al-Naehi | `https://cdn.mp3quran.net/audio/waleed-naehi/r1/SSS.mp3` |
+
+`SSS` is the surah's number in three digits, such as `002`.
+
 ### Quality and limitations
 
 - Rebuilt from the fonts with `tools/build-mushaf-lines.js`, the layout comes out identical to the published file.
 - In every timing file, each ayah has exactly the words of the layout, and the starts never go backwards.
 - Repeats were checked on 50 random ayahs with repeats per reciter (400 in all): the model transcribed each repeated part, and the words it heard were the words recorded.
+- In Warsh and Qalun, every word falls within MP3Quran's time for its ayah. Repeats were checked as in Hafs, on 30 random ayahs with repeats per recitation.
 - A few recordings on EveryAyah also hold the ayah after them (listed in the [changelog](CHANGELOG.md)). Their timings end at the ayah's last word, and the extra recitation in the file is left untimed.
 - Where a letter is drawn out long, or words are joined in recitation, a start can be off by part of a word. Please [report](https://github.com/Ah-Bassiouny/zad-quran-data/issues/new?template=timing.yml) any ayah that sounds wrong.
 
@@ -193,7 +225,16 @@ python tools/align.py words.json Alafasy_128kbps
 node tools/build-timings.js Alafasy_128kbps
 ```
 
-`align.py` keeps each finished surah in `out/<folder>/`, so it can be stopped and run again. `python tools/hear.py <folder> <surah> <ayah>` prints what the model hears in an ayah, to check a timing by ear. `node tools/score.js out/<folder> data/timings/<folder>.json` compares two sets of timings.
+For Warsh and Qalun, with the Complex's document unzipped:
+
+```
+node tools/make-riwaya-words.js warsh path/to/word/document.xml
+node tools/fetch-riwaya.js warsh_husary
+python tools/align_riwaya.py warsh_husary
+node tools/build-timings.js warsh_husary
+```
+
+`align.py` and `align_riwaya.py` keep each finished surah in `out/<folder>/`, so they can be stopped and run again. `python tools/hear_riwaya.py <id> <surah> [ayah ...]` is `hear.py` for Warsh and Qalun. `python tools/hear.py <folder> <surah> <ayah>` prints what the model hears in an ayah, to check a timing by ear. `node tools/score.js out/<folder> data/timings/<folder>.json` compares two sets of timings.
 
 The text comes from an API and may change. To see whether a rebuild still matches, run `node tools/build-mushaf-lines.js --check data/mushaf-lines.json`.
 

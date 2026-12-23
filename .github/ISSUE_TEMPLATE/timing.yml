@@ -5,7 +5,8 @@ body:
   - type: input
     id: reciter
     attributes:
-      label: Reciter folder · مجلد القارئ
+      label: Reciter file · ملف القارئ
+      description: The file's name in data/timings, such as Alafasy_128kbps or warsh_husary. · اسم الملف في data/timings.
       placeholder: Alafasy_128kbps
     validations:
       required: true
@@ -13,6 +14,7 @@ body:
     id: ayah
     attributes:
       label: Surah:ayah · السورة:الآية
+      description: In Warsh and Qalun, the ayah's number in that narration. · في ورش وقالون، رقم الآية في الرواية نفسها.
       placeholder: "2:255"
     validations:
       required: true

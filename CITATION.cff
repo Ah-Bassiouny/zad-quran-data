@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this data, please cite it as below."
 title: "Zad Almuslim mushaf data: the Madinah Mushaf line layout and word timings for Quran recitations"
-abstract: "The line layout of all 604 pages of the Madinah Mushaf (King Fahd Complex print of 1405 AH), extracted from the Complex's QCF V1 page fonts, and the start time of every word of every ayah for eight reciters in the Hafs riwayah, made by CTC forced alignment with an Arabic wav2vec2 model on EveryAyah recordings, with repeated words recorded in order."
+abstract: "The line layout of all 604 pages of the Madinah Mushaf (King Fahd Complex print of 1405 AH), extracted from the Complex's QCF V1 page fonts, and the start time of every word of every ayah in 19 recitations: eight in the Hafs narration on EveryAyah recordings, and eleven in the Warsh and Qalun narrations on MP3Quran recordings, made by CTC forced alignment with an Arabic wav2vec2 model, with repeated words recorded in order."
 type: dataset
-version: 1.0.1
-date-released: 2026-12-19
+version: 1.1.0
+date-released: 2026-12-23
 authors:
   - given-names: Ahmed
     family-names: Bassiouny
@@ -38,6 +38,16 @@ references:
     authors:
       - name: "EveryAyah"
     url: "https://everyayah.com"
+  - type: data
+    title: "MP3Quran recitations"
+    authors:
+      - name: "MP3Quran"
+    url: "https://mp3quran.net"
+  - type: data
+    title: "The Warsh and Qalun texts of the Quran"
+    authors:
+      - name: "King Fahd Glorious Quran Printing Complex"
+    url: "https://qurancomplex.gov.sa"
   - type: generic
     title: "QCF V1 Madinah Mushaf page fonts"
     authors:

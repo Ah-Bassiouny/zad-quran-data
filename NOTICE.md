@@ -38,5 +38,8 @@ The following are not included and are not ours:
 - The mushaf page fonts (QCF V1): © King Fahd Glorious Quran Printing Complex.
 - The Uthmani text: Tanzil Project (https://tanzil.net), under CC BY 3.0 with the
   condition that the text is copied verbatim (https://tanzil.net/docs/text_license).
-- The recitations: EveryAyah (https://everyayah.com) and their reciters.
+- The texts of the Warsh and Qalun narrations: © King Fahd Glorious Quran Printing Complex
+  (https://qurancomplex.gov.sa/fonts/warsh and /fonts/qalun).
+- The recitations: EveryAyah (https://everyayah.com) for Hafs, MP3Quran (https://mp3quran.net)
+  for Warsh and Qalun, and their reciters.
 - The speech model wav2vec2-large-xlsr-53-arabic: Jonatas Grosman, Apache 2.0.

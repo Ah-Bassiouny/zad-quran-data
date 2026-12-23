@@ -12,14 +12,14 @@ Open an issue with the form for a [timing](https://github.com/Ah-Bassiouny/zad-q
 
 ## Adding a reciter · إضافة قارئ
 
-1. Pick a reciter whose recitation is on [EveryAyah](https://everyayah.com) as one file per ayah.
-2. Follow "Rebuilding" in the README: `fetch-audio.js`, then `align.py`, then `build-timings.js`.
+1. Pick a reciter whose recitation is on [EveryAyah](https://everyayah.com) as one file per ayah, or for Warsh and Qalun on [MP3Quran](https://mp3quran.net) with the time of every ayah.
+2. Follow "Rebuilding" in the README: `fetch-audio.js`, then `align.py`, then `build-timings.js` (for Warsh and Qalun: add the reciter to `fetch-riwaya.js`, then `align_riwaya.py`).
 3. Listen to a few ayahs from different surahs with the timings, especially ones where the reciter repeats words.
 4. Open a pull request with `data/timings/<folder>.json`, and add the reciter to the tables in the README.
 
 <div dir="rtl">
 
-اختر قارئًا تلاوته على EveryAyah ملفًّا لكل آية، واتّبع خطوات «Rebuilding» في الملف README، ثم استمع إلى آيات من سور مختلفة مع التوقيت، وخاصةً التي يعيد فيها القارئ بعض الكلمات، ثم أرسل طلب دمج (Pull Request) بالملف الجديد.
+اختر قارئًا تلاوته على EveryAyah ملفًّا لكل آية، أو لورش وقالون على MP3Quran مع زمن كل آية، واتّبع خطوات «Rebuilding» في الملف README، ثم استمع إلى آيات من سور مختلفة مع التوقيت، وخاصةً التي يعيد فيها القارئ بعض الكلمات، ثم أرسل طلب دمج (Pull Request) بالملف الجديد.
 
 </div>
 
